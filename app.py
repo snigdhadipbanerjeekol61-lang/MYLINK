@@ -22,7 +22,7 @@ def go():
     with open('visits.log', 'a') as f:
         f.write(f"{datetime.datetime.now()} | IP:{ip} | {city},{country} | ISP:{isp} | UA:{request.headers.get('User-Agent')}\n")
 
-    return redirect('https://www.youtube.com/watch?v=dQw4w9WgXcQ', code=302)
+    return redirect('https://youtu.be/zhwwmdh2oyc?list=RDzhwwmdh2oyc&t=122', code=302)
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
